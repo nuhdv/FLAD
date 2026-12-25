@@ -1,13 +1,16 @@
 # FLAD
-Journal of Computer Reasearch and Development - Anomaly Detection
 
 This is the source code of the paper named **"Fusion Learning Based Unsupervised Anomaly Detection for Multi-Dimensional Time Series"** and published in Journal of Computer Reasearch and Development.
 
+Official implementation of the paper **"Fusion Learning Based Unsupervised Anomaly Detection for Multi-Dimensional Time Series"** published in *Journal of Computer Reasearch and Development*. (see https://crad.ict.ac.cn/article/doi/10.7544/issn1000-1239.202220490)
+
 ## Citation
-Please cite our paper if you find this code is useful.  
+
+Please cite our paper if you find this code is useful. 
 Zhou Xiaohui, Wang Yijie, Xu Hongzuo, Liu Mingyu. Fusion Learning Based Unsupervised Anomaly Detection for Multi-Dimensional Time Series[J]. Journal of Computer Research and Development, 2023, 60(3): 496-508. doi: 10.7544/issn1000-1239.202220490.
 
 ## Usage
+
 1. run main.py for sample usage. 
 2. Data set: You may want to find the sample input data set in the "datasets" folder.
 3. The input path can be an individual data set or just a folder.  
@@ -15,6 +18,7 @@ Zhou Xiaohui, Wang Yijie, Xu Hongzuo, Liu Mingyu. Fusion Learning Based Unsuperv
 
 
 ## Dependencies
+
 ```
 Python 3.6
 Troch == 1.7.0+cu110
