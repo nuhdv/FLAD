@@ -1,7 +1,5 @@
 # FLAD
 
-This is the source code of the paper named **"Fusion Learning Based Unsupervised Anomaly Detection for Multi-Dimensional Time Series"** and published in Journal of Computer Reasearch and Development.
-
 Official implementation of the paper **"Fusion Learning Based Unsupervised Anomaly Detection for Multi-Dimensional Time Series"** published in *Journal of Computer Reasearch and Development*. (see https://crad.ict.ac.cn/article/doi/10.7544/issn1000-1239.202220490)
 
 ## Citation
